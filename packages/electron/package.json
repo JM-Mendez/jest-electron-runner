@@ -9,7 +9,7 @@
     "dependencies": {
         "@jest-runner/core": "^0.0.12",
         "@jest-runner/rpc": "^0.0.12",
-        "electron": "^2.0.8",
+        "electron": "^41.1.1",
         "jest-haste-map": "^23.5.0",
         "jest-runner": "^23.5.0",
         "jest-runtime": "^23.5.0"
